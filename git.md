@@ -19,6 +19,7 @@
 
 #### Pull someone else's branch to local files:
 *  `git remote add <username> https://github.com/username/projectname.git  `(in github click code -> copy git link)
+*   (alternate: gh pr checkout NUM)
 *  `git fetch <username>`
 *  git pull <username> <branch>
 
